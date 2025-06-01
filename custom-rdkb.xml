@@ -5,5 +5,5 @@
 
     <remote name="gitlab" fetch="https://gitlab.com/meta1601722/" review=""/>
 
-    <project name="meta/meta-led" remote="gitlab" path="meta-led" revision="main"/>
+    <project name="meta-led" remote="gitlab" path="meta-led" revision="main"/>
 </manifest>
