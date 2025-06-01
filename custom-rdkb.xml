@@ -3,8 +3,8 @@
     <!-- Include the official RDK-B external sources -->
     <include name="rdkb-extsrc.xml" />
 
-    <remote name="gitlab" fetch="https://gitlab.com/meta1601722/" review=""/>
+    <remote name="origin" fetch="https://gitlab.com/meta1601722/" review=""/>
 
-    <project name="meta-led" remote="gitlab" path="meta-led" revision="main"/>
-    <project name="meta-custom-rdkb" remote="gitlab" path="meta-custom-rdkb" revision="main"/>
+    <project name="meta-led" remote="origin" path="meta-led" revision="main"/>
+    <project name="meta-custom-rdkb" remote="origin" path="meta-custom-rdkb" revision="main"/>
 </manifest>
