@@ -6,6 +6,6 @@
     <!-- meta layers for custom rdkb -->
     <remote name="custom-rdkb" fetch="https://gitlab.com/rdkb-dev/meta1601722/" review=""/>
 
-    <project name="meta-led" path="meta-led" revision="main"/>
-    <project name="meta-custom-rdkb" path="meta-custom-rdkb" revision="main"/>
+    <project name="meta-led" path="meta-led" remote="custom-rdkb" revision="main"/>
+    <project name="meta-custom-rdkb" path="meta-custom-rdkb" remote="custom-rdkb" revision="main"/>
 </manifest>
