@@ -4,8 +4,8 @@
     <include name="rdkb-extsrc.xml" />
 
     <!-- meta layers for custom rdkb -->
-    <remote name="custom-rdkb" fetch="https://gitlab.com/rdkb-dev/meta1601722/" review=""/>
-    <remote name="custom-ccsp-ext" fetch="https://gitlab.com/rdkb-dev/rdk/components/custom/" revision="main"/>
+    <remote name="custom-rdkb" fetch="https://github.com/Chakib08/" review=""/>
+    <remote name="custom-ccsp-ext" fetch="https://github.com/Chakib08/" revision="main"/>
 
     <!-- Meta layers -->
     <project name="meta-led" path="meta-led" remote="custom-rdkb" revision="main"/>

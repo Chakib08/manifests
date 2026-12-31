@@ -32,7 +32,7 @@ docker ps -a
 Use repo to clone all the meta layers to build rdkb
 ```
 cd rdkb-work/
-repo init -u https://gitlab.com/meta1601722/manifests -m custom-rdkb.xml -b main
+repo init -u https://github.com/Chakib08/manifests -m custom-rdkb.xml -b main
 repo sync --no-clone-bundle --no-tags
 ```
 
