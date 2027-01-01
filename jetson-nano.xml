@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <!-- Yocto build for the Jetson Nano 4GB developer kit, Yocto 4.0 "kirkstone" with Jetson Linux R32.7.6 -->
+    <remote name="oe" fetch="https://git.openembedded.org/"/>
+    <remote name="yocto" fetch="https://git.yoctoproject.org/"/>
+    <remote name="oe-github" fetch="https://github.com/openembedded/"/>
+    <remote name="oe4t" fetch="https://github.com/OE4T/"/>
+    <remote name="custom" fetch="https://github.com/Chakib08/"/>
+
+    <default revision="kirkstone" sync-j="4"/>
+
+    <!-- bitbake 2.0 is the release that belongs to kirkstone -->
+    <project name="bitbake" path="bitbake" remote="oe" revision="2.0"/>
+    <project name="openembedded-core" path="openembedded-core" remote="oe"/>
+    <project name="meta-yocto" path="meta-yocto" remote="yocto"/>
+    <project name="meta-openembedded" path="meta-openembedded" remote="oe-github"/>
+    <!-- The last branch that supports the Jetson Nano; kirkstone itself only supports Orin -->
+    <project name="meta-tegra" path="meta-tegra" remote="oe4t" revision="kirkstone-l4t-r32.7.x"/>
+
+    <project name="meta-custom-jetson" path="meta-custom-jetson" remote="custom" revision="main"/>
+</manifest>
