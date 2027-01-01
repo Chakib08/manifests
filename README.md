@@ -1,8 +1,7 @@
 # manifests: native Raspberry Pi 4
 
-This branch builds a plain Yocto image for the Raspberry Pi 4 (64-bit), without RDK, using Yocto 6.0 "wrynose"
-(LTS until April 2030). It only uses `rpi.xml`; the other manifests belong to the RDK builds, see the
-[main branch](https://github.com/Chakib08/manifests/tree/main).
+`rpi.xml` fetches the sources of a Yocto image for the Raspberry Pi 4 (64-bit), using Yocto 6.0 "wrynose" (LTS until
+April 2030).
 
 | Layer | Branch |
 |---|---|
@@ -12,7 +11,7 @@ This branch builds a plain Yocto image for the Raspberry Pi 4 (64-bit), without 
 
 ## Build container
 
-Wrynose needs Python 3.9 and GCC 10.1 or later, so the RDK-B container (Ubuntu 20.04) cannot build it. Build this one from
+Wrynose needs Python 3.9 and GCC 10.1 or later. Build the container from
 [dockerfiles](https://github.com/Chakib08/dockerfiles):
 
 ```bash
@@ -38,11 +37,10 @@ repo sync --no-clone-bundle --no-tags
 
 ## Build
 
-Put the SSH public keys that may log in to the board in `~/rpi-dev/authorized_keys` first: the image has no password login.
-
 ```bash
 source meta-custom-rpi/setup-environment
 bitbake custom-rpi-image
 ```
 
-The image is `tmp/deploy/images/raspberrypi4-64/custom-rpi-image-raspberrypi4-64.rootfs.wic.bz2`.
+The image is `tmp/deploy/images/raspberrypi4-64/custom-rpi-image-raspberrypi4-64.rootfs.wic.bz2`. To log in to the board, see
+[meta-custom-rpi](https://github.com/Chakib08/meta-custom-rpi#ssh-access).
