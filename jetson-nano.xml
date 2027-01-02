@@ -5,6 +5,7 @@
     <remote name="yocto" fetch="https://git.yoctoproject.org/"/>
     <remote name="oe-github" fetch="https://github.com/openembedded/"/>
     <remote name="oe4t" fetch="https://github.com/OE4T/"/>
+    <remote name="qt5" fetch="https://github.com/meta-qt5/"/>
     <remote name="custom" fetch="https://github.com/Chakib08/"/>
 
     <default revision="kirkstone" sync-j="4"/>
@@ -14,6 +15,8 @@
     <project name="openembedded-core" path="openembedded-core" remote="oe"/>
     <project name="meta-yocto" path="meta-yocto" remote="yocto"/>
     <project name="meta-openembedded" path="meta-openembedded" remote="oe-github"/>
+    <!-- For the camera applications -->
+    <project name="meta-qt5" path="meta-qt5" remote="qt5"/>
     <!-- The last branch that supports the Jetson Nano; kirkstone itself only supports Orin -->
     <project name="meta-tegra" path="meta-tegra" remote="oe4t" revision="kirkstone-l4t-r32.7.x"/>
 

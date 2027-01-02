@@ -9,7 +9,7 @@ supports the original Jetson Nano: newer meta-tegra branches only support the Or
 | Layer | Branch |
 |---|---|
 | bitbake | `2.0` |
-| openembedded-core, meta-yocto, meta-openembedded | `kirkstone` |
+| openembedded-core, meta-yocto, meta-openembedded, meta-qt5 | `kirkstone` |
 | meta-tegra | `kirkstone-l4t-r32.7.x` |
 | [meta-custom-jetson](https://github.com/Chakib08/meta-custom-jetson) | `main` |
 
